@@ -1,0 +1,85 @@
+plugin-reloaded: "&a&l[CelestialArmor] &aYou have successfully reloaded the plugin!"
+unknown-player: "&a&l[CelestialArmor] &cUnknown player!"
+unknown-set: "&a&l[CelestialArmor] &cUnknown set!"
+received-set: "&b&l[!] &bYou have received the set: &7%set%"
+
+sets:
+  phantombonus:
+    enabled: true
+
+    activated-msg: "&b&l[!] &bYou have activated the phantom set!"
+
+    #This will give how much +% damage someone wearing the full set would do. In this case, 20% more.
+    damage-dealt: 20
+    #This will reduce the damage taken by -% someone wearing the full set would take. In this case, 20% less.
+    damage-taken: 20
+
+    Particles:
+
+      kill-enabled: true
+      death-enabled: true
+      constant-enabled: true
+
+      death: "CLOUD:0.5:5" #<particle>:<speed>:<amount>
+      kill: "CLOUD:0.5:5" #<particle>:<speed>:<amount>
+      constant: "10:CLOUD:0.5:10" #<seconds>:<particle>:<speed>:<amount>
+
+    Sounds:
+
+      kill-enabled: true
+      death-enabled: true
+
+      kill: "LEVEL_UP:10"
+      death: "LEVEL_UP:10"
+
+    armor:
+      helmet:
+          type: "DIAMOND_HELMET"
+          name: "&eΩ &6&l&nGOD&6&l''S &e&lENTHRONE &6Ω"
+          lore:
+          - '&7The crown worn by a banished God...'
+          - ''
+          - '&6&l&nP&E&L&NE&6&l&nR&e&l&nK&6&l&nS&7:'
+          - '&6&l* &7+20%&e Damage Increase'
+          - '&6&l* &7-20%&e Enemy Damage'
+          - ''
+          - '&7&o(( Requires the whole scattered set ))'
+          enchants:
+          - 'PROTECTION_ENVIRONMENTAL:7'
+          - 'DURABILITY:4'
+      chestplate:
+          type: "DIAMOND_CHESTPLATE"
+          name: "&c&lΩ &4&l&nSATAN&4&l''S &c&lCLOAK &cΩ"
+          lore:
+          - '&cThe legendary shroud of the Phantom.'
+          - ''
+          - '&c&lPHANTOM SET BONUS'
+          - '&cDeal +25% damage to all enemies.'
+          - '&7&o(Requires all 4 phantom items.)'
+          enchants:
+          - 'PROTECTION_ENVIRONMENTAL:6'
+          - 'DURABILITY:3'
+      leggings:
+          type: "DIAMOND_LEGGINGS"
+          name: "&aΩ &2&l&nATHENA&2&l''S &a&lROBESET &2Ω"
+          lore:
+          - '&cThe demonic robe of the Phantom.'
+          - ''
+          - '&c&lPHANTOM SET BONUS'
+          - '&cDeal +25% damage to all enemies.'
+          - '&7&o(Requires all 4 phantom items.)'
+          enchants:
+          - 'PROTECTION_ENVIRONMENTAL:6'
+          - 'DURABILITY:3'
+      boots:
+          type: "DIAMOND_BOOTS"
+          name: "&7Ω &8&l&nLUCIFER&8&l''S &7&lNAPOLEAN &8Ω"
+          lore:
+          - '&cThe silent sandals of the Phantom.'
+          - ''
+          - '&c&lPHANTOM SET BONUS'
+          - '&cDeal +25% damage to all enemies.'
+          - '&7&o(Requires all 4 phantom items.)'
+          enchants:
+          - 'PROTECTION_ENVIRONMENTAL:6'
+          - 'DURABILITY:3'
